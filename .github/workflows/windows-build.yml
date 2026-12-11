@@ -17,7 +17,8 @@ jobs:
         with:
           node-version: '22'
       - name: Run web tests
-        run: node --test source/tests/categories.mjs source/tests/ui-logic.mjs source/tests/worker.mjs
+        working-directory: source
+        run: node --test tests/categories.mjs tests/ui-logic.mjs tests/worker.mjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
