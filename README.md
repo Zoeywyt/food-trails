@@ -4,7 +4,7 @@
 
 - [网页版](https://food-trails-cwz-2026.courteousring34.chatgpt.site)
 - [完整源码 ZIP](food-trails-source.zip)
-- [Windows 构建下载](../../actions)：打开最新成功运行，在 Artifacts 下载 FoodTrails-Windows，解压得到 FoodTrails.exe。
+- [下载 Windows EXE](https://github.com/Zoeywyt/food-trails/releases/download/v0.1.0/FoodTrails.exe)
 
 ## 使用方式
 
@@ -16,7 +16,7 @@
 
 ## Windows EXE
 
-在 [Actions](../../actions) 的最新成功构建中下载 FoodTrails-Windows 附件，解压后双击 FoodTrails.exe。需要 Windows 10/11 与 Microsoft Edge WebView2 Runtime。数据在 %LOCALAPPDATA%\FoodTrails\webview，与 EXE 分离；更新时替换 EXE 即可。网页浏览器数据不会自动进入桌面版，请使用上述 JSON 备份。
+从 [v0.1.0 发布页](https://github.com/Zoeywyt/food-trails/releases/tag/v0.1.0) 下载 FoodTrails.exe，双击运行。需要 Windows 10/11 与 Microsoft Edge WebView2 Runtime。数据在 %LOCALAPPDATA%\FoodTrails\webview，与 EXE 分离；更新时替换 EXE 即可。网页浏览器数据不会自动进入桌面版，请使用上述 JSON 备份。
 
 自行构建：下载[源码 ZIP](food-trails-source.zip)，Windows 安装 Python 3.10+，解压后运行 desktop/build-windows.bat，生成 desktop/dist/FoodTrails.exe。
 
